@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Daphne Giffin's favorite things
+  </title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+  <h1>Daphne's Favorite Things</h1>
+  <nav class="top-nav">
+    <a href="index.html">Home</a>
+    <a href="page2.html">Movies</a>
+    <a href="page3.html">Music</a>
+    <a href="page4.html">Books</a>
+    <a href="page5.html">TV shows</a>
+  </nav>
+</header>
+
+   <main>
+    <section>
+      <h2>Welcome!</h2>
+      <img src="HomePageImage.JPG" alt="Picture of Me" class="profile-pic">
+      <p>
+        Hi, I’m Daphne! This website is a little collection of my favorite things. 
+        Included in my site are my favorite movies, TV shows, Books, and music.
+      </p>
+    </section>
+  </main>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
